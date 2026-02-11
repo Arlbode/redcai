@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+  <!-- 1) Definición de snippets -->
+  <template id="s_redcai_hero" name="RED CAI Hero">
+    <section class="s_text_block redcai-hero bg-light">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-12 col-lg-7">
+            <h1 class="redcai-hero__title">Red CAI</h1>
+            <p class="lead redcai-hero__subtitle">
+              Articulamos capacidades, datos e iniciativas para fortalecer la ciencia y la gestión editorial.
+            </p>
+            <div class="mt-3 d-flex gap-2 flex-wrap">
+              <a class="btn btn-primary" href="/servicios">Conoce nuestros servicios</a>
+              <a class="btn btn-outline-secondary" href="/la-red">Conoce la Red</a>
+            </div>
+          </div>
+          <div class="col-12 col-lg-5">
+            <div class="ratio ratio-16x9 bg-white border rounded"></div>
+            <small class="text-muted d-block mt-2">
+              (Espacio para imagen/video institucional editable)
+            </small>
+          </div>
+        </div>
+      </div>
+    </section>
+  </template>
+
+  <template id="s_redcai_axes" name="RED CAI Ejes">
+    <section class="s_text_block redcai-section">
+      <div class="container">
+        <div class="d-flex justify-content-between align-items-end flex-wrap gap-2">
+          <h2 class="mb-0">Ejes estratégicos</h2>
+          <a href="/ejes" class="btn btn-sm btn-outline-primary">Ver detalle</a>
+        </div>
+
+        <div class="mt-4 redcai-cards">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">Colaboración científica</h5>
+              <p class="card-text">Conectamos actores y capacidades para investigación y redes.</p>
+            </div>
+          </div>
+
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">Inteligencia científica</h5>
+              <p class="card-text">Análisis y datos para decisiones, métricas e impacto.</p>
+            </div>
+          </div>
+
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">Visibilidad e impacto</h5>
+              <p class="card-text">Estrategias para posicionamiento, indexación y difusión.</p>
+            </div>
+          </div>
+
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">Fortalecimiento editorial</h5>
+              <p class="card-text">Mejoras de proceso y calidad en gestión editorial.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </template>
+
+  <template id="s_redcai_cta" name="RED CAI CTA">
+    <section class="s_call_to_action redcai-section bg-dark text-white">
+      <div class="container">
+        <div class="row align-items-center g-3">
+          <div class="col-12 col-lg-8">
+            <h2 class="mb-1">¿Quieres trabajar con la Red?</h2>
+            <p class="mb-0 opacity-75">Explora el portafolio y solicita acompañamiento.</p>
+          </div>
+          <div class="col-12 col-lg-4 text-lg-end">
+            <a class="btn btn-primary" href="/servicios">Conoce nuestros servicios</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </template>
+
+  <!-- 2) Registrar snippets en el panel del editor -->
+  <template id="snippets" inherit_id="website.snippets" name="RED CAI Snippets">
+    <xpath expr="//div[@id='snippet_structure']" position="inside">
+      <t t-snippet="redcai_website.s_redcai_hero"/>
+      <t t-snippet="redcai_website.s_redcai_axes"/>
+      <t t-snippet="redcai_website.s_redcai_cta"/>
+    </xpath>
+  </template>
+
+</odoo>

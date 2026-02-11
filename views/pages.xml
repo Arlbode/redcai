@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+  <!-- Página HOME en "/" -->
+  <record id="page_redcai_home" model="website.page">
+    <field name="name">Inicio</field>
+    <field name="url">/</field>
+    <field name="is_published">True</field>
+    <field name="website_published">True</field>
+    <field name="key">redcai_website.home</field>
+    <field name="type">qweb</field>
+    <field name="arch_db" type="html">
+      <![CDATA[
+        <t t-name="redcai_website.home">
+          <t t-call="website.layout">
+            <div id="wrap" class="oe_structure">
+              <t t-snippet="redcai_website.s_redcai_hero"/>
+              <section class="s_text_block redcai-section">
+                <div class="container">
+                  <div class="row g-4">
+                    <div class="col-12 col-lg-7">
+                      <h2>¿Quiénes somos?</h2>
+                      <p class="lead">
+                        Somos una red que impulsa la colaboración, la inteligencia de datos y el fortalecimiento editorial.
+                      </p>
+                      <p class="mb-0">
+                        Integramos instituciones y comunidades para aumentar la visibilidad y el impacto de la producción científica.
+                      </p>
+                    </div>
+                    <div class="col-12 col-lg-5">
+                      <div class="p-4 bg-light border rounded h-100">
+                        <h5 class="mb-2">Nuestro enfoque</h5>
+                        <ul class="mb-0">
+                          <li>Servicios basados en evidencia</li>
+                          <li>Mejora continua</li>
+                          <li>Interoperabilidad y apertura</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+              <t t-snippet="redcai_website.s_redcai_axes"/>
+              <t t-snippet="redcai_website.s_redcai_cta"/>
+            </div>
+          </t>
+        </t>
+      ]]>
+    </field>
+  </record>
+
+</odoo>
