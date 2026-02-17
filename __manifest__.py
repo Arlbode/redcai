@@ -1,18 +1,22 @@
-# redcai_website/__manifest__.py
 {
-    "name": "RED CAI - Website",
-    "version": "19.0.1.0.0",
-    "category": "Website",
-    "summary": "Home institucional y snippets para la Red (Odoo 19)",
-    "depends": ["website"],
-    "data": [
-        "views/assets.xml",
-        "views/snippets.xml",
-        "views/pages.xml",
-        "views/menus.xml",
+    'name': 'REDCAI Website',
+    'version': '1.0',
+    'depends': ['website', 'crm'],
+    'data': [
+        'security/ir.model.access.csv',
+        'data/service_data.xml',
+        'data/crm_stage_data.xml',
+        'views/menu.xml',
+        'views/service_views.xml',
+        'views/website_templates.xml',
+        'views/assets.xml',
     ],
-    "demo": [],
-    "license": "LGPL-3",
-    "application": False,
-    "installable": True,
+    'assets': {
+        'web.assets_frontend': [
+            'redcai_website/static/src/css/style.css',
+            'redcai_website/static/src/js/form.js',
+        ],
+    },
+    'installable': True,
 }
+
