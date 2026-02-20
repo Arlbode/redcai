@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <record id="backend_menu_redcai_services" model="website.menu">
+    <field name="name">Servicios</field>
+    <field name="url">/services</field>
+    <field name="parent_id" ref="website.main_menu"/>
+    <field name="sequence">20</field>
+  </record>
+
+  <record id="website_menu_redcai_methodology" model="website.menu">
+    <field name="name">Metodología</field>
+    <field name="url">/metodologia</field>
+    <field name="parent_id" ref="website.main_menu"/>
+    <field name="sequence">40</field>
+  </record>
+
+  <record id="website_menu_redcai_contact" model="website.menu">
+    <field name="name">Contacto</field>
+    <field name="url">/contact</field>
+    <field name="parent_id" ref="website.main_menu"/>
+    <field name="sequence">60</field>
+  </record>
+</odoo>

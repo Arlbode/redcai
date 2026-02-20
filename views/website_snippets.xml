@@ -1,0 +1,17 @@
+<odoo>
+  <template id="snippet_redcai_hero" name="RED CAI Hero" inherit_id="website.snippets" priority="20">
+    <xpath expr="//div[@id='snippet_structure']" position="inside">
+      <t t-snippet="redcai_website.s_redcai_hero" t-thumbnail="/redcai_website/static/src/img/hero-bg.jpg"/>
+    </xpath>
+  </template>
+
+  <template id="s_redcai_hero" name="RED CAI Hero Block">
+    <section class="redcai-hero">
+      <div class="container">
+        <h1>Red de Colaboración Académica, Investigativa y Visibilidad Científica</h1>
+        <p class="lead">Fortalecemos calidad editorial, certificación y visibilidad internacional.</p>
+        <a class="btn btn-primary" href="/contact?service=relatic">Solicitar diagnóstico</a>
+      </div>
+    </section>
+  </template>
+</odoo>

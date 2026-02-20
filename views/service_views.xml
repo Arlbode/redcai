@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+  <!-- LIST VIEW (antes tree) -->
+  <record id="view_redcai_service_list" model="ir.ui.view">
+    <field name="name">redcai.service.list</field>
+    <field name="model">redcai.service</field>
+    <field name="arch" type="xml">
+      <list>
+        <field name="sequence" widget="handle"/>
+        <field name="name"/>
+        <field name="service_type"/>
+        <field name="slug"/>
+        <field name="active"/>
+      </list>
+    </field>
+  </record>
+
+  <!-- FORM VIEW -->
+  <record id="view_redcai_service_form" model="ir.ui.view">
+    <field name="name">redcai.service.form</field>
+    <field name="model">redcai.service</field>
+    <field name="arch" type="xml">
+      <form>
+        <sheet>
+          <group>
+            <field name="active"/>
+            <field name="sequence"/>
+            <field name="name"/>
+            <field name="slug"/>
+            <field name="service_type"/>
+            <field name="short_pitch"/>
+            <field name="cta_label"/>
+            <field name="cta_anchor"/>
+          </group>
+          <notebook>
+            <page string="Contenido">
+              <field name="description_html" widget="html"/>
+            </page>
+            <page string="SEO">
+              <field name="seo_title"/>
+              <field name="seo_description"/>
+            </page>
+          </notebook>
+        </sheet>
+      </form>
+    </field>
+  </record>
+
+  <!-- ACTION -->
+  <record id="action_redcai_services" model="ir.actions.act_window">
+    <field name="name">Servicios RED CAI</field>
+    <field name="res_model">redcai.service</field>
+    <field name="view_mode">list,form</field>
+  </record>
+
+  <!-- MENUS -->
+  <menuitem id="menu_redcai_root"
+            name="RED CAI"
+            sequence="10"
+            action="action_redcai_services"/>
+
+  <menuitem id="menu_redcai_services"
+            name="Servicios"
+            parent="menu_redcai_root"
+            action="action_redcai_services"
+            sequence="20"/>
+
+</odoo>

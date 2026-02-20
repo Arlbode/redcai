@@ -1,0 +1,6 @@
+.redcai-hero { padding: 72px 0; }
+.redcai-hero h1 { font-weight: 700; letter-spacing: -0.02em; }
+.redcai .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.service-card { border: 1px solid rgba(0,0,0,.08); border-radius: 16px; padding: 18px; background: #fff; }
+.redcai-authority { padding: 36px 0; }
+.redcai-cta { margin: 32px 0; padding: 24px; border-radius: 16px; border: 1px solid rgba(0,0,0,.08); }

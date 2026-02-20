@@ -1,0 +1,6 @@
+<odoo>
+  <record id="crm_stage_lead_entrante" model="crm.stage">
+    <field name="name">Lead Entrante</field>
+    <field name="sequence">1</field>
+  </record>
+</odoo>

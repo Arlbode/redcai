@@ -1,22 +1,37 @@
+# redcai_website/__manifest__.py
 {
-    'name': 'REDCAI Website',
-    'version': '1.0',
-    'depends': ['website', 'crm'],
-    'data': [
-        'security/ir.model.access.csv',
-        'data/service_data.xml',
-        'data/crm_stage_data.xml',
-        'views/menu.xml',
-        'views/service_views.xml',
-        'views/website_templates.xml',
-        'views/assets.xml',
+    "name": "RED CAI Website",
+    "version": "19.0.1.0.0",
+    "category": "Website",
+    "summary": "Website institucional RED CAI + Servicios + Captación CRM",
+    "depends": [
+        "website",
+        "website_crm",
+        "crm",
+        "documents",
     ],
-    'assets': {
-        'web.assets_frontend': [
-            'redcai_website/static/src/css/style.css',
-            'redcai_website/static/src/js/form.js',
+    "data": [
+        "security/security.xml",
+        "security/ir.model.access.csv",
+        "views/service_views.xml",
+        "views/site_settings_views.xml",
+        #"views/assets.xml",
+        #"views/website_snippets.xml",
+        "views/website_templates.xml",
+        "data/crm_stages.xml",
+        "data/redcai_pages.xml",
+        "data/redcai_menus.xml",
+        "data/demo_services.xml",
+        #"data/mail_templates.xml",
+    ],
+    "assets": {
+        "web.assets_frontend": [
+            "redcai_website/static/src/css/redcai.css",
+            "redcai_website/static/src/js/contact_form.js",
+            "redcai_website/static/src/js/snippets.js",
         ],
     },
-    'installable': True,
+    "installable": True,
+    "application": True,
+    "license": "LGPL-3",
 }
-
