@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <record id="view_redcai_settings_form" model="ir.ui.view">
+    <field name="name">redcai.site.settings.form</field>
+    <field name="model">redcai.site.settings</field>
+    <field name="arch" type="xml">
+      <form>
+        <sheet>
+
+          <group string="Branding / Home">
+            <field name="site_name"/>
+            <field name="hero_title"/>
+            <field name="hero_subtitle"/>
+            <field name="hero_cta_primary_label"/>
+            <field name="hero_cta_primary_url"/>
+            <field name="hero_cta_secondary_label"/>
+            <field name="hero_cta_secondary_url"/>
+          </group>
+
+          <group string="Autoridad">
+            <field name="authority_block_title"/>
+            <field name="authority_block_body"/>
+          </group>
+
+          <group string="Footer">
+            <field name="footer_claim"/>
+          </group>
+
+          <!-- ✅ NUEVO: Email / Contacto (SIN attrs, compatible Odoo 17+) -->
+          <group string="Email / Contacto (Microsoft 365)">
+            <field name="enable_email_notifications"/>
+            <field name="contact_from_email" invisible="not enable_email_notifications"/>
+            <field name="contact_recipient_emails" invisible="not enable_email_notifications"/>
+          </group>
+
+        </sheet>
+      </form>
+    </field>
+  </record>
+
+  <record id="action_redcai_settings" model="ir.actions.act_window">
+    <field name="name">Ajustes Website RED CAI</field>
+    <field name="res_model">redcai.site.settings</field>
+    <field name="view_mode">form</field>
+    <field name="target">current</field>
+  </record>
+
+  <menuitem id="menu_redcai_settings" name="Ajustes Website"
+            parent="menu_redcai_root" action="action_redcai_settings" sequence="30"/>
+</odoo>

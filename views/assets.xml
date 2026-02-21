@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<odoo>
-  <template id="assets_frontend" inherit_id="web.assets_frontend" name="RED CAI assets">
-    <xpath expr="." position="inside">
-      <link rel="stylesheet" type="text/scss" href="/redcai_website/static/src/scss/redcai.scss"/>
-    </xpath>
-  </template>
-</odoo>

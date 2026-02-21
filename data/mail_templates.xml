@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+  <!-- Email interno al equipo -->
+  <record id="mail_template_redcai_contact_team" model="mail.template">
+    <field name="name">RED CAI | Nuevo contacto (Equipo)</field>
+    <field name="model_id" ref="crm.model_crm_lead"/>
+    <field name="subject">Nuevo contacto web: ${object.partner_name or 'Sin nombre'} (${object.contact_name or ''})</field>
+    <field name="email_from">${ctx.get('email_from') or (user.email_formatted or '')}</field>
+    <field name="email_to">${ctx.get('email_to') or ''}</field>
+    <field name="body_html" type="html">
+      <![CDATA[
+        <div>
+          <p><b>Nuevo contacto desde el website RED CAI</b></p>
+          <ul>
+            <li><b>Nombre:</b> ${object.partner_name or ''}</li>
+            <li><b>Email:</b> ${object.email_from or ''}</li>
+            <li><b>Teléfono:</b> ${object.phone or ''}</li>
+            <li><b>Institución:</b> ${object.company_name or ''}</li>
+            <li><b>Servicio de interés:</b> ${ctx.get('service_interest') or ''}</li>
+          </ul>
+          <p><b>Mensaje:</b></p>
+          <p>${(ctx.get('message') or '').replace('\n','<br/>')}</p>
+          <p>Lead ID: ${object.id}</p>
+        </div>
+      ]]>
+    </field>
+    <field name="auto_delete" eval="True"/>
+  </record>
+
+  <!-- Confirmación al cliente -->
+  <record id="mail_template_redcai_contact_customer" model="mail.template">
+    <field name="name">RED CAI | Confirmación (Cliente)</field>
+    <field name="model_id" ref="crm.model_crm_lead"/>
+    <field name="subject">Hemos recibido su solicitud | RED CAI</field>
+    <field name="email_from">${ctx.get('email_from') or (user.email_formatted or '')}</field>
+    <field name="email_to">${object.email_from or ''}</field>
+    <field name="body_html" type="html">
+      <![CDATA[
+        <div>
+          <p>Hola ${object.partner_name or ''},</p>
+          <p>Gracias por contactarnos. Hemos recibido su solicitud y un miembro del equipo RED CAI le escribirá a la brevedad.</p>
+          <p><b>Resumen:</b> Servicio de interés: ${ctx.get('service_interest') or ''}</p>
+          <p>— RED CAI</p>
+        </div>
+      ]]>
+    </field>
+    <field name="auto_delete" eval="True"/>
+  </record>
+
+</odoo>

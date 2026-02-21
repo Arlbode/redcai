@@ -1,0 +1,12 @@
+<odoo>
+  <record id="service_relatic" model="redcai.service">
+    <field name="sequence">10</field>
+    <field name="name">Diagnóstico Editorial RELATIC</field>
+    <field name="slug">diagnostico-relatic</field>
+    <field name="service_type">relatic</field>
+    <field name="short_pitch">Evaluación técnica con evidencias y matriz de cumplimiento para fortalecer su revista.</field>
+    <field name="cta_anchor">relatic</field>
+    <field name="seo_title">Diagnóstico Editorial RELATIC | RED CAI</field>
+    <field name="seo_description">Diagnóstico editorial con metodología estructurada, evidencias y recomendaciones accionables.</field>
+  </record>
+</odoo>

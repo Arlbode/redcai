@@ -1,0 +1,496 @@
+<odoo>
+
+  <!-- HOME (Optimizado para conversión + captación CRM) -->
+  <template id="redcai_home" name="RED CAI Home">
+    <t t-call="website.layout">
+      <t t-set="title">RED CAI | Impulso Empresarial de la Ciencia: Visibilidad, Indexación y Resultados</t>
+      <t t-set="meta_description">
+        RED CAI mejora calidad editorial, acelera indexación y amplifica visibilidad científica con servicios medibles: RELATIC, mejoras, XML-JATS, formación y bibliometría.
+      </t>
+
+      <main class="redcai redcai-academic">
+
+        <!-- HERO con imagen de fondo + overlay -->
+        <section class="redcai-hero redcai-hero--bg"
+                 style="background-image:url('/redcai_website/static/src/img/hero_academic.jpg');">
+          <div class="redcai-hero__overlay"></div>
+
+          <div class="container position-relative">
+            <div class="row align-items-center g-4">
+              <div class="col-lg-7">
+                <div data-anim="fade-up">
+                  <div class="redcai-kicker">Red de Colaboración Académica, Investigativa y Visibilidad Científica</div>
+                  <h1 class="mb-2 text-white">Ciencia con resultados: visibilidad, indexación e impacto medible</h1>
+                  <p class="lead mb-3 text-white-75">
+                    RED CAI acompaña a instituciones y revistas científicas para <strong>profesionalizar procesos</strong>,
+                    <strong>cumplir estándares internacionales</strong> y <strong>convertir producción científica en posicionamiento</strong>.
+                  </p>
+
+                  <div class="d-flex flex-wrap gap-2">
+                    <a class="btn btn-primary" href="/services">Ver servicios</a>
+                    <a class="btn btn-outline-light" href="/contact?service=relatic">Solicitar diagnóstico</a>
+                    <a class="btn btn-link link-light" href="/methodology">Ver metodología</a>
+                  </div>
+
+                  <div class="mt-3">
+                    <small class="text-white-75">
+                      Entregables trazables • Evidencias • Estándares (Scopus/DOAJ/SciELO) • Enfoque en ROI académico
+                    </small>
+                  </div>
+                </div>
+
+                <!-- Trust badges -->
+                <div class="row mt-4 g-2">
+                  <div class="col-md-4">
+                    <div class="redcai-paper" data-anim="fade-up" data-anim-delay="80">
+                      <div class="fw-semibold">Diagnóstico + Ruta</div>
+                      <div class="text-muted small">Brechas claras y plan priorizado</div>
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="redcai-paper" data-anim="fade-up" data-anim-delay="140">
+                      <div class="fw-semibold">Implementación</div>
+                      <div class="text-muted small">No solo recomendamos: ejecutamos</div>
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="redcai-paper" data-anim="fade-up" data-anim-delay="200">
+                      <div class="fw-semibold">Visibilidad</div>
+                      <div class="text-muted small">Métricas, altmetrics y posicionamiento</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Microform CRM -->
+              <div class="col-lg-5">
+                <div class="redcai-form-card" data-anim="fade-left" data-anim-delay="120">
+                  <h2 class="h5 mb-2">Reciba una propuesta en 48h hábiles</h2>
+                  <p class="text-muted small mb-3">
+                    Envíe los datos mínimos. Le respondemos con un enfoque recomendado y el alcance inicial.
+                  </p>
+
+                  <form action="/contact/submit" method="post" class="redcai-form">
+                    <input type="hidden" name="csrf_token" t-att-value="request.csrf_token()"/>
+                    <input type="hidden" name="source" value="website_home_hero"/>
+                    <input type="hidden" name="service_interest" value="relatic"/>
+
+                    <div class="mb-2">
+                      <label class="form-label">Nombre</label>
+                      <input class="form-control" type="text" name="name" required="required"/>
+                    </div>
+
+                    <div class="mb-2">
+                      <label class="form-label">Email institucional</label>
+                      <input class="form-control" type="email" name="email" required="required"/>
+                    </div>
+
+                    <div class="mb-2">
+                      <label class="form-label">Institución</label>
+                      <input class="form-control" type="text" name="institution" required="required"/>
+                    </div>
+
+                    <div class="mb-2">
+                      <label class="form-label">Qué busca lograr</label>
+                      <select class="form-control" name="goal">
+                        <option value="indexacion">Preparar indexación (Scopus/DOAJ/Latindex)</option>
+                        <option value="mejora_editorial">Mejorar proceso editorial y revisión por pares</option>
+                        <option value="xml_jats">Implementar XML-JATS / interoperabilidad</option>
+                        <option value="visibilidad">Aumentar visibilidad y citación</option>
+                        <option value="formacion">Capacitar equipo editorial</option>
+                      </select>
+                    </div>
+
+                    <div class="mt-3 d-grid">
+                      <button class="btn btn-primary" type="submit">Solicitar propuesta</button>
+                    </div>
+
+                    <div class="mt-2 text-muted small">
+                      Al enviar, acepta ser contactado por el equipo RED CAI. Confidencialidad garantizada.
+                    </div>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Segmentación rápida -->
+        <section class="container mt-5">
+          <div class="row g-3">
+            <div class="col-md-4">
+              <div class="redcai-paper" data-anim="fade-up">
+                <h3 class="h5">Universidades</h3>
+                <p class="mb-0">Posicionamiento institucional, métricas y fortalecimiento editorial con foco en estándares.</p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="redcai-paper" data-anim="fade-up" data-anim-delay="100">
+                <h3 class="h5">Revistas científicas</h3>
+                <p class="mb-0">Diagnóstico RELATIC + implementación + XML-JATS para interoperabilidad e indexación.</p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="redcai-paper" data-anim="fade-up" data-anim-delay="200">
+                <h3 class="h5">Gobiernos / Agencias</h3>
+                <p class="mb-0">Inteligencia científica para decisiones: bibliometría, tendencias y evidencia accionable.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Problemas -> Soluciones -->
+        <section class="container mt-5">
+          <div class="row g-4 align-items-stretch">
+            <div class="col-lg-6">
+              <div class="redcai-paper h-100" data-anim="fade-right">
+                <h2 class="h4 mb-3">Dolores frecuentes que resolvemos</h2>
+                <ul class="mb-0">
+                  <li>Baja visibilidad internacional y pocas citaciones.</li>
+                  <li>Revistas sin indexación o con procesos editoriales débiles.</li>
+                  <li>Revisión por pares lenta, poco auditada o inconsistente.</li>
+                  <li>Falta de interoperabilidad (metadatos, OAI-PMH, XML).</li>
+                  <li>Sin estrategia de posicionamiento y difusión científica.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="redcai-paper h-100 redcai-paper--tint" data-anim="fade-left">
+                <h2 class="h4 mb-3">Resultados que puede esperar</h2>
+                <ul class="mb-0">
+                  <li>Hoja de ruta priorizada con evidencias y entregables.</li>
+                  <li>Mejoras implementadas en políticas, flujo editorial y comités.</li>
+                  <li>Contenidos listos para estándares (XML-JATS y repositorios).</li>
+                  <li>Plan de visibilidad con métricas y seguimiento.</li>
+                  <li>Equipo editorial capacitado para sostener la mejora.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Servicios dinámicos -->
+        <section class="redcai-services mt-5">
+          <div class="container">
+            <div class="d-flex align-items-end justify-content-between flex-wrap gap-2" data-anim="fade-up">
+              <div>
+                <h2 class="mb-2">Servicios estratégicos</h2>
+                <p class="mb-0 text-muted">Seleccione un servicio y solicite alcance. Respuesta con propuesta inicial.</p>
+              </div>
+              <a class="btn btn-outline-primary" href="/services">Ver todos</a>
+            </div>
+
+            <div class="grid mt-4">
+              <t t-foreach="services" t-as="s">
+                <article class="service-card redcai-paper" data-anim="fade-up">
+                  <h3 class="mb-1"><t t-esc="s.name"/></h3>
+                  <p class="mb-3"><t t-esc="s.short_pitch"/></p>
+
+                  <div class="d-flex flex-wrap gap-2">
+                    <a class="btn btn-outline-primary" t-att-href="'/services/%s' % s.slug">Detalles</a>
+                    <a class="btn btn-primary" t-att-href="'/contact?service=%s' % (s.cta_anchor or s.service_type)">
+                      <t t-esc="s.cta_label or 'Solicitar'"/>
+                    </a>
+                  </div>
+                </article>
+              </t>
+            </div>
+          </div>
+        </section>
+
+        <!-- Lead magnet -->
+        <section class="container mt-5">
+          <div class="redcai-paper" data-anim="fade-up">
+            <div class="row align-items-center g-3">
+              <div class="col-lg-8">
+                <h2 class="h4 mb-1">Descargue la “Checklist de preparación para indexación”</h2>
+                <p class="text-muted mb-0">
+                  Una guía rápida para identificar brechas editoriales y priorizar mejoras (ideal para comités editoriales).
+                </p>
+              </div>
+              <div class="col-lg-4">
+                <a class="btn btn-primary w-100" href="/contact?service=relatic&amp;source=lead_magnet_checklist">Solicitar checklist por email</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- CTA FINAL -->
+        <section class="redcai-cta mt-5" data-anim="fade-up">
+          <div class="container text-center">
+            <h2>Agende una reunión estratégica</h2>
+            <p class="mb-3">
+              Cuéntenos su objetivo (indexación, calidad editorial, XML-JATS o visibilidad). Le propondremos un plan por fases.
+            </p>
+            <a class="btn btn-primary" href="/contact?service=relatic&amp;source=cta_final">Contactar</a>
+            <a class="btn btn-outline-primary ms-2" href="/services">Explorar servicios</a>
+          </div>
+        </section>
+
+      </main>
+    </t>
+  </template>
+  
+  <!-- LISTA SERVICIOS (más empresarial + CTA + anclas CRM) -->
+  <template id="redcai_services" name="RED CAI Services">
+    <t t-call="website.layout">
+      <t t-set="title">Servicios | RED CAI</t>
+      <t t-set="meta_description">Servicios RED CAI: RELATIC, mejoras editoriales, XML-JATS, capacitación, bibliometría y estrategias de visibilidad científica.</t>
+
+      <main class="redcai container">
+
+        <section class="mt-4">
+          <h1>Servicios</h1>
+          <p class="lead mb-0">
+            Servicios modulares y medibles. Elija un objetivo y construimos una ruta de trabajo por fases.
+          </p>
+        </section>
+
+        <!-- Bloque de filtros “comerciales” (sin JS) -->
+        <section class="mt-4">
+          <div class="p-3 border rounded-3 bg-light">
+            <div class="row g-2 align-items-center">
+              <div class="col-lg-8">
+                <div class="fw-semibold">¿Qué necesita lograr primero?</div>
+                <div class="text-muted small">Elija el servicio y solicite propuesta: respuesta con alcance inicial.</div>
+              </div>
+              <div class="col-lg-4 d-flex gap-2">
+                <a class="btn btn-outline-primary w-100" href="/contact?service=relatic">Diagnóstico</a>
+                <a class="btn btn-primary w-100" href="/contact">Propuesta</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Grid DINÁMICO real (con tus modelos) -->
+        <section class="mt-4">
+          <div class="grid">
+            <t t-foreach="services" t-as="s">
+              <article class="service-card">
+                <h2 class="h5 mb-1"><t t-esc="s.name"/></h2>
+                <p class="mb-3"><t t-esc="s.short_pitch"/></p>
+
+                <div class="d-flex flex-wrap gap-2">
+                  <a class="btn btn-outline-primary" t-att-href="'/services/%s' % s.slug">Detalles</a>
+                  <a class="btn btn-primary" t-att-href="'/contact?service=%s' % (s.cta_anchor or s.service_type)">
+                    <t t-esc="s.cta_label or 'Solicitar'"/>
+                  </a>
+                </div>
+
+                <div class="mt-2 text-muted small">
+                  <span>Tipo:</span> <t t-esc="s.service_type"/>
+                </div>
+              </article>
+            </t>
+          </div>
+        </section>
+
+        <!-- CTA: Captación CRM -->
+        <section class="mt-5">
+          <div class="p-4 border rounded-3">
+            <div class="row g-3 align-items-center">
+              <div class="col-lg-8">
+                <h2 class="h4 mb-1">¿No sabe por dónde empezar?</h2>
+                <p class="mb-0 text-muted">
+                  Solicite un diagnóstico inicial. Le indicaremos el camino más corto hacia estándares y visibilidad.
+                </p>
+              </div>
+              <div class="col-lg-4">
+                <a class="btn btn-primary w-100" href="/contact?service=relatic">Solicitar diagnóstico</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </main>
+    </t>
+  </template>
+
+  <!-- DETALLE SERVICIO -->
+  <template id="redcai_service_detail" name="RED CAI Service Detail">
+    <t t-call="website.layout">
+      <t t-set="title"><t t-esc="service.seo_title or service.name"/></t>
+      <t t-set="meta_description"><t t-esc="service.seo_description or service.short_pitch"/></t>
+
+      <main class="redcai container">
+        <section class="mt-4">
+          <h1><t t-esc="service.name"/></h1>
+          <p class="lead text-muted" t-if="service.short_pitch"><t t-esc="service.short_pitch"/></p>
+        </section>
+
+        <section class="service-detail mt-3">
+          <t t-raw="service.description_html"/>
+        </section>
+
+        <!-- CTA sticky-ish -->
+        <section class="mt-4 p-4 border rounded-3 bg-light">
+          <div class="row align-items-center g-2">
+            <div class="col-lg-8">
+              <h2 class="h5 mb-1">Solicite alcance y propuesta</h2>
+              <p class="mb-0 text-muted small">
+                Reciba un plan por fases, entregables y próximos pasos según su objetivo institucional.
+              </p>
+            </div>
+            <div class="col-lg-4">
+              <a class="btn btn-primary w-100" t-att-href="'/contact?service=%s' % (service.cta_anchor or service.service_type)">
+                <t t-esc="service.cta_label or 'Solicitar propuesta'"/>
+              </a>
+            </div>
+          </div>
+        </section>
+      </main>
+    </t>
+  </template>
+
+  <!-- CONTACTO (optimizado para CRM / preselección por querystring service) -->
+  <template id="redcai_contact" name="RED CAI Contact">
+    <t t-call="website.layout">
+      <t t-set="title">Contacto | RED CAI</t>
+      <t t-set="meta_description">Contacto RED CAI: solicite diagnóstico RELATIC, mejoras editoriales, XML-JATS, capacitación y bibliometría/visibilidad.</t>
+
+      <main class="redcai container">
+        <section class="mt-4">
+          <h1>Contacto</h1>
+          <p class="text-muted">
+            Envíenos su objetivo. Le responderemos con el servicio recomendado, alcance inicial y próximos pasos.
+          </p>
+        </section>
+
+        <section class="mt-3">
+          <form action="/contact/submit" method="post" class="redcai-form">
+            <input type="hidden" name="csrf_token" t-att-value="request.csrf_token()"/>
+            <input type="hidden" name="source" t-att-value="request.params.get('source') or 'website_contact'"/>
+
+            <div class="row">
+              <div class="col-md-6">
+                <label class="form-label">Nombre</label>
+                <input class="form-control" type="text" name="name" required="required"/>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Email</label>
+                <input class="form-control" type="email" name="email" required="required"/>
+              </div>
+            </div>
+
+            <div class="row mt-2">
+              <div class="col-md-6">
+                <label class="form-label">Teléfono (opcional)</label>
+                <input class="form-control" type="text" name="phone"/>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Institución</label>
+                <input class="form-control" type="text" name="institution"/>
+              </div>
+            </div>
+
+            <div class="row mt-2">
+              <div class="col-md-6">
+                <label class="form-label">Servicio de interés</label>
+                <select class="form-control" name="service_interest" required="required">
+                  <option value="" disabled="disabled" t-att-selected="not service">Seleccione…</option>
+                  <option value="relatic" t-att-selected="service == 'relatic'">Diagnóstico RELATIC</option>
+                  <option value="mejora" t-att-selected="service == 'mejora'">Implementación de Mejoras Editoriales</option>
+                  <option value="xml" t-att-selected="service == 'xml'">Marcación XML-JATS</option>
+                  <option value="formacion" t-att-selected="service == 'formacion'">Capacitación</option>
+                  <option value="consultoria" t-att-selected="service == 'consultoria'">Consultoría</option>
+                </select>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Objetivo principal</label>
+                <select class="form-control" name="goal">
+                  <option value="indexacion">Indexación / cumplimiento estándares</option>
+                  <option value="calidad_editorial">Calidad editorial y revisión por pares</option>
+                  <option value="interoperabilidad">Interoperabilidad (OAI-PMH/XML)</option>
+                  <option value="visibilidad">Visibilidad / citación / métricas</option>
+                  <option value="formacion">Capacitación equipo</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="mt-2">
+              <label class="form-label">Mensaje</label>
+              <textarea class="form-control" name="message" rows="5" placeholder="Cuéntenos su contexto (revista/institución), meta (indexación/visibilidad) y estado actual."></textarea>
+            </div>
+
+            <div class="mt-3 d-flex flex-wrap gap-2">
+              <button class="btn btn-primary" type="submit">Enviar solicitud</button>
+              <a class="btn btn-outline-primary" href="/services">Ver servicios</a>
+            </div>
+
+            <div class="mt-2 text-muted small">
+              Sus datos se usarán únicamente para responder a su solicitud. Confidencialidad garantizada.
+            </div>
+          </form>
+        </section>
+      </main>
+    </t>
+  </template>
+
+  <!-- THANK YOU -->
+  <template id="redcai_thank_you" name="RED CAI Thank you">
+    <t t-call="website.layout">
+      <t t-set="title">Gracias | RED CAI</t>
+      <main class="redcai container">
+        <section class="mt-4">
+          <h1>Gracias</h1>
+          <p>Hemos recibido su solicitud. Un miembro del equipo le contactará.</p>
+          <div class="d-flex flex-wrap gap-2">
+            <a class="btn btn-primary" href="/services">Explorar servicios</a>
+            <a class="btn btn-outline-primary" href="/methodology">Ver metodología</a>
+          </div>
+        </section>
+      </main>
+    </t>
+  </template>
+
+  <!-- METODOLOGÍA -->
+  <template id="redcai_methodology" name="RED CAI Metodología">
+    <t t-call="website.layout">
+      <t t-set="title">Metodología | RED CAI</t>
+      <t t-set="meta_description">Metodología de evaluación y acompañamiento editorial basada en evidencias, planificación y estándares.</t>
+
+      <main class="redcai container">
+        <section class="mt-4">
+          <h1>Metodología</h1>
+          <p class="text-muted">
+            RED CAI aplica un enfoque de diagnóstico y acompañamiento editorial basado en evidencias, planificación y control de cumplimiento,
+            orientado a estándares y visibilidad científica.
+          </p>
+        </section>
+
+        <section class="mt-3">
+          <h2>Fases</h2>
+          <ol>
+            <li><strong>Diagnóstico:</strong> evaluación técnica, evidencias y brechas.</li>
+            <li><strong>Plan de mejora:</strong> acciones priorizadas, responsables y cronograma.</li>
+            <li><strong>Implementación:</strong> acompañamiento técnico-editorial y verificación.</li>
+            <li><strong>Visibilidad:</strong> publicación, interoperabilidad y medición de impacto.</li>
+          </ol>
+        </section>
+
+        <section class="mt-3">
+          <h2>Entregables</h2>
+          <ul>
+            <li>Informe técnico estructurado</li>
+            <li>Matriz de cumplimiento</li>
+            <li>Evidencias documentales</li>
+            <li>Recomendaciones accionables y trazables</li>
+          </ul>
+        </section>
+
+        <section class="mt-4 p-4 border rounded-3 bg-light">
+          <div class="row align-items-center g-2">
+            <div class="col-lg-8">
+              <h3 class="h5 mb-1">¿Quiere una ruta priorizada?</h3>
+              <p class="mb-0 text-muted small">Solicite diagnóstico RELATIC y reciba un plan por fases.</p>
+            </div>
+            <div class="col-lg-4">
+              <a class="btn btn-primary w-100" href="/contact?service=relatic">Solicitar diagnóstico</a>
+            </div>
+          </div>
+        </section>
+      </main>
+    </t>
+  </template>
+
+</odoo>

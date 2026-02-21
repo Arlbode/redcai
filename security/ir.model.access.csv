@@ -1,1 +1,4 @@
 id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_redcai_service_manager,redcai.service manager,model_redcai_service,redcai_website.group_redcai_manager,1,1,1,1
+access_redcai_settings_manager,redcai.settings manager,model_redcai_site_settings,redcai_website.group_redcai_manager,1,1,1,0
+access_redcai_intake_public,redcai.intake public,model_redcai_lead_intake,base.group_public,0,0,1,0

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="0">
+
+    <!-- =========================================================
+         HOME PAGE: "/" -> usa template redcai_website.redcai_home
+         ========================================================= -->
+    <record id="view_redcai_homepage" model="ir.ui.view">
+        <field name="name">RED CAI Home Page</field>
+        <field name="type">qweb</field>
+        <field name="key">redcai_website.page_home</field>
+        <field name="arch" type="xml">
+            <t t-call="redcai_website.redcai_home"/>
+        </field>
+    </record>
+
+    <record id="page_redcai_home" model="website.page">
+        <field name="name">Inicio</field>
+        <field name="url">/</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="redcai_website.view_redcai_homepage"/>
+    </record>
+
+    <!-- =========================================================
+         SERVICES PAGE: "/services" -> template redcai_website.redcai_services
+         ========================================================= -->
+    <record id="view_redcai_services_page" model="ir.ui.view">
+        <field name="name">RED CAI Services Page</field>
+        <field name="type">qweb</field>
+        <field name="key">redcai_website.page_services</field>
+        <field name="arch" type="xml">
+            <t t-call="redcai_website.redcai_services"/>
+        </field>
+    </record>
+
+    <record id="page_redcai_services" model="website.page">
+        <field name="name">Servicios</field>
+        <field name="url">/services</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="redcai_website.view_redcai_services_page"/>
+    </record>
+
+    <!-- =========================================================
+         CONTACT PAGE: "/contact" -> template redcai_website.redcai_contact
+         ========================================================= -->
+    <record id="view_redcai_contact_page" model="ir.ui.view">
+        <field name="name">RED CAI Contact Page</field>
+        <field name="type">qweb</field>
+        <field name="key">redcai_website.page_contact</field>
+        <field name="arch" type="xml">
+            <t t-call="redcai_website.redcai_contact"/>
+        </field>
+    </record>
+
+    <record id="page_redcai_contact" model="website.page">
+        <field name="name">Contacto</field>
+        <field name="url">/contact</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="redcai_website.view_redcai_contact_page"/>
+    </record>
+
+    <!-- =========================================================
+         METHODOLOGY PAGE: "/metodologia" -> template redcai_website.redcai_methodology
+         ========================================================= -->
+    <record id="view_redcai_methodology_page" model="ir.ui.view">
+        <field name="name">RED CAI Methodology Page</field>
+        <field name="type">qweb</field>
+        <field name="key">redcai_website.page_methodology</field>
+        <field name="arch" type="xml">
+            <t t-call="redcai_website.redcai_methodology"/>
+        </field>
+    </record>
+
+    <record id="page_redcai_methodology" model="website.page">
+        <field name="name">Metodología</field>
+        <field name="url">/metodologia</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="redcai_website.view_redcai_methodology_page"/>
+    </record>
+
+    <!-- =========================================================
+         THANK YOU PAGE: "/gracias" -> template redcai_website.redcai_thank_you
+         ========================================================= -->
+    <record id="view_redcai_thank_you_page" model="ir.ui.view">
+        <field name="name">RED CAI Thank You Page</field>
+        <field name="type">qweb</field>
+        <field name="key">redcai_website.page_thank_you</field>
+        <field name="arch" type="xml">
+            <t t-call="redcai_website.redcai_thank_you"/>
+        </field>
+    </record>
+
+    <record id="page_redcai_thank_you" model="website.page">
+        <field name="name">Gracias</field>
+        <field name="url">/gracias</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="redcai_website.view_redcai_thank_you_page"/>
+    </record>
+
+</odoo>
