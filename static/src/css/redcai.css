@@ -4,3 +4,80 @@
 .service-card { border: 1px solid rgba(0,0,0,.08); border-radius: 16px; padding: 18px; background: #fff; }
 .redcai-authority { padding: 36px 0; }
 .redcai-cta { margin: 32px 0; padding: 24px; border-radius: 16px; border: 1px solid rgba(0,0,0,.08); }
+
+/* --- Academic look & feel --- */
+.redcai-academic {
+  --rcai-ink: #0b1b2a;
+  --rcai-paper: #ffffff;
+  --rcai-paper-tint: #f6f9fc;
+  --rcai-border: rgba(10, 25, 41, 0.12);
+  --rcai-shadow: 0 10px 30px rgba(10, 25, 41, 0.10);
+}
+
+/* Hero background */
+.redcai-hero--bg {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  padding: 72px 0;
+  color: #fff;
+}
+.redcai-hero__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, rgba(8, 18, 28, 0.82), rgba(8, 18, 28, 0.45));
+  pointer-events: none;
+}
+.redcai-kicker {
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.18);
+  font-size: 0.85rem;
+}
+
+/* Paper cards */
+.redcai-paper {
+  background: var(--rcai-paper);
+  border: 1px solid var(--rcai-border);
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: var(--rcai-shadow);
+}
+.redcai-paper--tint {
+  background: var(--rcai-paper-tint);
+}
+
+.redcai-form-card {
+  background: rgba(255,255,255,0.96);
+  border: 1px solid var(--rcai-border);
+  border-radius: 18px;
+  box-shadow: var(--rcai-shadow);
+  padding: 22px;
+}
+
+/* --- Scroll animations (IntersectionObserver) --- */
+[data-anim] {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 700ms ease, transform 700ms ease;
+  will-change: opacity, transform;
+}
+[data-anim].is-visible {
+  opacity: 1;
+  transform: none;
+}
+[data-anim="fade-left"] { transform: translateX(18px); }
+[data-anim="fade-right"] { transform: translateX(-18px); }
+[data-anim="fade-up"] { transform: translateY(18px); }
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  [data-anim] {
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

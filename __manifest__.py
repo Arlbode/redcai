@@ -34,6 +34,6 @@
     },
     "installable": True,
     "application": True,
-    "icon": "redcai_website,static/description/icon.png",
+    "icon": "static/description/icon.png",
     "license": "LGPL-3",
 }

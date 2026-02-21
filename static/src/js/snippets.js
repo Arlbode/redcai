@@ -36,3 +36,36 @@
     init();
   }
 })();
+/** Scroll reveal for RED CAI (no deps) */
+(function () {
+  function initScrollReveal() {
+    const nodes = document.querySelectorAll("[data-anim]");
+    if (!nodes.length) return;
+
+    const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduceMotion) {
+      nodes.forEach((el) => el.classList.add("is-visible"));
+      return;
+    }
+
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        const el = entry.target;
+        const delay = el.getAttribute("data-anim-delay");
+        if (delay) el.style.transitionDelay = `${parseInt(delay, 10)}ms`;
+        el.classList.add("is-visible");
+        io.unobserve(el);
+      });
+    }, { threshold: 0.12 });
+
+    nodes.forEach((el) => io.observe(el));
+  }
+
+  // Odoo website: DOM ready
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initScrollReveal);
+  } else {
+    initScrollReveal();
+  }
+})();
