@@ -1,6 +1,7 @@
 # redcai_website/__manifest__.py
 {
     "name": "RED CAI Website",
+    "author": "equipo de desarrollo RED CAI",
     "version": "19.0.1.0.0",
     "category": "Website",
     "summary": "Website institucional RED CAI + Servicios + Captación CRM",
@@ -28,10 +29,11 @@
         "web.assets_frontend": [
             "redcai_website/static/src/css/redcai.css",
             "redcai_website/static/src/js/contact_form.js",
-            "redcai_website/static/src/js/snippets.js",
+            "redcai_website/static/src/js/snippets.js", 
         ],
     },
     "installable": True,
     "application": True,
+    "icon": "redcai_website,static/description/icon.png",
     "license": "LGPL-3",
 }

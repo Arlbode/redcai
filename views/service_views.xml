@@ -58,12 +58,12 @@
   <menuitem id="menu_redcai_root"
             name="RED CAI"
             sequence="10"
-            action="action_redcai_services"/>
+            action="action_redcai_services"
+            web_icon="redcai_website,static/description/icon.png"/>
 
   <menuitem id="menu_redcai_services"
             name="Servicios"
             parent="menu_redcai_root"
             action="action_redcai_services"
             sequence="20"/>
-
 </odoo>
